@@ -34,8 +34,10 @@ book:
     - 00-02-notes-mental_fill-in.qmd
     - 00-03-notes-constructive_fill-in.qmd
   appendices:
+    - appendix-action.qmd # id: app-brain
     - appendix-brain.qmd # id: app-brain
     - appendix-cognitive_capacity.qmd # id: app-cognitive-capacity
+    - appendix-differentiating_API-MCP.qmd
     - appendix-evolving_mindmap.qmd # id: fig-mindmap
     - appendix-glossary.qmd # id: sec-book-glossary
     - references.qmd # id: sec-book-references
