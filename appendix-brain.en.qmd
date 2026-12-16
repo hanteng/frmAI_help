@@ -15,7 +15,8 @@ tags:
 - [ ] Check **external links**: verify all related entries are linked
 - [ ] Confirm navigation blocks: .callout-tip .callout-imp .callout-nte .callout-warning
 :::
-# 🧠 Brain: «Observe» Tao-Intelligence Practice {.appendix #app-brain}
+# 🧠 Brain {.appendix #app-brain}
+<sup> ⁃ «Observe» Tao-Intelligence Practice</sup>
 
 ::: {.small}
 > **Brain/Mind**, born of _eons of evolution_, is both **power** and **principle**. **Humans** must **grasp** the mechanism of its transformation, and **know** the wonder of its _texture_.

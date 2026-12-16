@@ -18,7 +18,7 @@ crossref:
 - [ ] 檢查**外部連結**：所有相關條目是否已連結
 - [ ] 確認導航區塊：.callout-tip .callout-imp .callout-nte .callout-warning
 :::
-# 匡 Framing the Gap {.appendix #app-frame-mind-model-meaning}
+# 🖼️ Framing the Gap {.appendix #app-frame-mind-model-meaning}
 <sup> ⁃ ⁃ "Kuang-Miu" (匡繆): The Mind, Models, and Meaning </sup>
 
 > To frame something with imaginations and disciplines: to rectify an error and ask the Muses for inspiratoins continuously and simultaneously.

@@ -26,7 +26,8 @@ tags:
 - [x] Confirm navigation blocks: .callout-tip .callout-imp .callout-nte .callout-warning
 :::
 
-# 🪜 Cognitive Capacity: «Curate» 🙶Constructive Fill-in🙷 {.appendix #app-cognitive-capacity}
+# 🪜 Capabilities {.appendix #app-cognitive-capacity}
+<sup> ⁃ «Curate» 🙶Constructive Fill-in🙷 </sup>
 
 ::: {.small}
 > **The ladder of capacity**, spanning _eons of time and space_, living beings moving from **survival** to **transcendence**;

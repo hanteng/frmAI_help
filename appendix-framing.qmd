@@ -18,7 +18,7 @@ crossref:
 - [ ] 檢查**外部連結**：所有相關條目是否已連結
 - [ ] 確認導航區塊：.callout-tip .callout-imp .callout-nte .callout-warning
 :::
-# 匡 框住缺口 {.appendix #app-frame-mind-model-meaning}
+# 🖼️ 框住缺口 {.appendix #app-frame-mind-model-meaning}
 <sup> ⁃ «匡繆» 心智、模型與意義</sup>
 
 > 匡繆，既持續匡正謬誤，也是向繆思求正。
@@ -36,6 +36,7 @@ crossref:
 - [`心智`](#def-mind)與[`大腦`](#sec-brain)（AQAL 的上方象限）
 - [`近側發展區`](#sec-zpd)（Zone of Proximal Development）
 :::
+
 
 ## 開場：缺口與張力 {#sec-framing-opening}
 

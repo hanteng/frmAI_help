@@ -27,7 +27,8 @@ tags:
 - [ ] Check **external links**: verify all related entries are linked
 - [ ] Confirm navigation blocks: .callout-tip .callout-imp .callout-nte .callout-warning
 :::
-# “💪Action”: «Response» Action Concerto {.appendix #app-action}
+# 💪Action  {.appendix #app-action}
+<sup> ⁃ «Response» Action Concerto</sup>
 
 ::: {.small}
 > "To know and **not act** is not yet to know." ~Wang Yangming, *Instructions for Practical Living*
