@@ -1,0 +1,50 @@
+---
+number-sections: false 
+tags:
+  - 腦補
+  - 心智
+  - 模型
+  - 意義
+  - "#sec-framing-the-gap"
+lang: zh-TW
+crossref:
+  chapters: true
+---
+::: {.callout-warning #nte--ed-index title="✎ 編輯筆記" collapse=true open=false}
+- [x] 逐句**事實查核**
+- [x] 檢視**邏輯流程** 
+- [ ] 確保**精簡易懂**的文字風格 
+- [ ] 檢查**內部連結**：所有相關條目是否已連結 
+- [ ] 檢查**外部連結**：所有相關條目是否已連結
+- [ ] 確認導航區塊：.callout-tip .callout-imp .callout-nte .callout-warning
+:::
+# 匡 框住缺口 {.appendix #app-frame-mind-model-meaning}
+<sup> ⁃ «匡繆» 心智、模型與意義</sup>
+
+> 匡繆，既持續匡正謬誤，也是向繆思求正。
+>
+> *To frame something with imaginations and disciplines: to rectify an error and ask the Muses for inspiratoins continuously and simultaneously.*
+
+::: {.callout-note #nte-framing-key-terms title="本章關鍵詞"}
+本章引用本書詞彙表中的若干條目，讀者可先行查閱：
+
+- [`腦補`](#def-mental-fill-in)（Mental Fill-in）
+- [`知行鷹架`](#sec-constructive-fill-in)（Constructive Fill-in）
+- [`認知鷹架`](#sec-cognitive-scaffolding)（Cognitive Scaffolding）
+- [`認知負荷`](#sec-cognitive-load)（Cognitive Load）
+- [`雙系統理論`](#sec-dual-process-theory)（Dual Process Theory）
+- [`心智`](#def-mind)與[`大腦`](#sec-brain)（AQAL 的上方象限）
+- [`近側發展區`](#sec-zpd)（Zone of Proximal Development）
+:::
+
+## 開場：缺口與張力 {#sec-framing-opening}
+
+每一次理解都始於缺口。孩子看見牆上移動的影子，會想像一隻動物、父母的手，或是睡前手影說故事。古代占卜者讀龜甲上的裂紋，判斷吉凶，之後還把應驗與否刻在骨上，這就是所謂的「驗辭」。人類從來不是等資訊完整才行動，而是先補出一個解釋，再讓世界（或世人）來檢驗它。
+
+這種在已知與所需之間架起橋樑的心智補全，就是[腦補](#def-mental-fill-in)。它有行動的目的，也是可以訓練的能力。
+
+腦補帶著一種張力。只要填補仍是暫時的答案，並對修正保持開放，它就有用；一旦被當成真實世界本身，它就變得危險。從占卜到科學，人類的進步常始於承認缺口，然後在時間與資源有限的條件下，決定哪些必須改變，哪些可以暫時保持不變。
+
+這種張力也會產生摩擦。若填補能隨證據修正，缺口就能順利跨過；若不肯修正，或修正過度，人就會跌跌撞撞。大型語言模型的語言十分流暢，有時讓使用者信心滿滿，但流暢本身也可能被誤認為能力，甚至被誤認為已經過驗證的答案。
+
+本附錄從心智（Minds）、模型（Models）與意義（Meanings）這三個層面，說明這些缺口補全中的多層張力。目標是幫助讀者同時駕馭想像與紀律，學會在框架之內與框架之外思考。

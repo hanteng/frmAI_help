@@ -1,0 +1,51 @@
+---
+number-sections: false 
+tags:
+  - mental fill-ins
+  - minds
+  - models
+  - meanings
+  - "#sec-framing-the-gap"
+lang: zh-TW
+crossref:
+  chapters: true
+---
+::: {.callout-warning #nte--ed-index title="✎ 編輯筆記" collapse=true open=false}
+- [x] 逐句**事實查核**
+- [x] 檢視**邏輯流程** 
+- [ ] 確保**精簡易懂**的文字風格 
+- [ ] 檢查**內部連結**：所有相關條目是否已連結 
+- [ ] 檢查**外部連結**：所有相關條目是否已連結
+- [ ] 確認導航區塊：.callout-tip .callout-imp .callout-nte .callout-warning
+:::
+# 匡 Framing the Gap {.appendix #app-frame-mind-model-meaning}
+<sup> ⁃ ⁃ "Kuang-Miu" (匡繆): The Mind, Models, and Meaning </sup>
+
+> To frame something with imaginations and disciplines: to rectify an error and ask the Muses for inspiratoins continuously and simultaneously.
+>
+> *匡繆，既持續匡正謬誤，也是向繆思求正。*
+
+::: {.callout-note #nte-framing-key-terms title="Key Terms in This Chapter"}
+This chapter references several entries from the book's glossary; readers may wish to consult them beforehand:
+
+- [`Mental Fill-in`](#def-mental-fill-in)
+- [`Constructive Fill-in`](#sec-constructive-fill-in)
+- [`Cognitive Scaffolding`](#sec-cognitive-scaffolding)
+- [`Cognitive Load`](#sec-cognitive-load)
+- [`Dual Process Theory`](#sec-dual-process-theory)
+- [`Mind`](#def-mind) and [`Brain`](#sec-brain) (The upper quadrants of the AQAL model)
+- [`Zone of Proximal Development`](#sec-zpd)
+:::
+
+
+## Opening: Gaps and Tension {#sec-framing-opening}
+
+Every act of understanding begins with a gap. A child, seeing a moving shadow on the wall, might think of an animal, parent’s hands, or a character from a bedtime shadow-puppet story. Ancient state advisors interpreted the cracks on tortoise shells to predict fortune or misfortune; they would later inscribe the actual outcome—whether the prediction came true—onto the bone itself. This is known as the "verification inscription" (*yan ci*). Humans have never waited for complete information before taking action; instead, we construct an explanation to fill the void, then allow the world (or others) to put that explanation to the test.
+
+This mental act of "filling in"—bridging the gap between what is known and what is required—is what I call [Mental Fill-in](#def-mental-fill-in). It serves an actionable purpose and is a skill that can be cultivated.
+
+Mental Fill-in carries an inherent tension. As long as the "fill-in" remains a provisional answer—subject to correction—it is useful. However, the moment it is mistaken for reality itself, it becomes dangerous. From divination to science, human progress often begins with the acknowledgment of a gap—followed by a decision, made under constraints of time and resources, regarding what must change and what can, for the moment, remain the same.
+
+This tension inevitably generates friction. If the process of filling a gap is adjusted in light of new evidence, the gap can be successfully bridged; however, a refusal to adapt—or an overcorrection—can lead to stumbling. Large Language Models (LLMs) exhibit remarkable linguistic fluency, which can instill great confidence in users. Yet, this very fluency is easily mistaken for genuine capability, or even for answers that have been empirically verified.
+
+This appendix explores the multifaceted tensions inherent in bridging such gaps, examining them through three lenses: Minds, Models, and Meanings. The objective is to help readers harness both imagination and discipline, learning to think both within and beyond established frameworks.

@@ -39,6 +39,7 @@ book:
     - appendix-cognitive_capacity.qmd # id: app-cognitive-capacity
     - appendix-differentiating_API-MCP.qmd
     - appendix-evolving_mindmap.qmd # id: fig-mindmap
+    - appendix-framing.qmd # id: fig-cover
     - appendix-glossary.qmd # id: sec-book-glossary
     - references.qmd # id: sec-book-references
 
