@@ -1,4 +1,4 @@
-name: "Deploy Quarto Book (hanteng/babelquarto)"
+name: "Deploy Quarto Book (ropensci-review-tools/babelquarto)"
 on:
   push:
     branches: [main]
@@ -15,8 +15,8 @@ concurrency:
 
 env:
   # Toggle between your fork and upstream here:
-  BABELQUARTO_REPO: "hanteng/babelquarto"  # <-- FORK (or branch)
-  #BABELQUARTO_REPO: "ropensci-review-tools/babelquarto"                     # <-- UPSTREAM ORIGINAL
+  # BABELQUARTO_REPO: "hanteng/babelquarto"  # <-- FORK (or branch)
+  BABELQUARTO_REPO: "ropensci-review-tools/babelquarto"                     # <-- UPSTREAM ORIGINAL
 
 jobs:
   build-and-deploy:
