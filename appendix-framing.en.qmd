@@ -6,7 +6,6 @@ tags:
   - models
   - meanings
   - "#sec-framing-the-gap"
-lang: zh-TW
 crossref:
   chapters: true
 ---
