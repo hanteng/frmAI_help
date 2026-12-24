@@ -37,7 +37,7 @@ book:
     - appendix-action.qmd # id: app-brain
     - appendix-brain.qmd # id: app-brain
     - appendix-cognitive_capacity.qmd # id: app-cognitive-capacity
-    - appendix-differentiating_API-MCP.qmd
+    - appendix-distinguishing.qmd
     - appendix-evolving_mindmap.qmd # id: fig-mindmap
     - appendix-framing.qmd # id: fig-cover
     - appendix-glossary.qmd # id: sec-book-glossary
