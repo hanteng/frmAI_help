@@ -33,6 +33,43 @@ Get ready to embark on a journey of mental and cognitive capacities using these 
 
 <!-- ## 💧🔥 On Water and Fire {#sec-mental_fill-in-water-fire} -->
 
+## 🖼️ Coping Mechanisms and AI Problematics ㉄
+
+We witness how cognitive capacities 🙶cope🙷 with the world by our ❝Mental Fill-in❞ regarding "water" and "fire":
+
+- What to do when it's too dark? 🔥 Use fire to enlight.
+
+- What to do when too thirsty? 💧 Drink water to survive.
+
+❝Mental Fill-in❞ outlines "posture based on situations", thereby driving "actionable readiness."
+
+By sensing "situaions" that driving further "actions," this structured view of cognitive capacities can be utilized when building artificial intelligence systems to:
+
+* Address the **[Frame Problem](01-04-Frame_Problem.qmd)**:
+	* Define "**perception-decision-action**" patterns or modules, such as:
+* Address **[Gestalt Psychology](01-05-Gestalt_Psychology.qmd)**:
+	  Provide cognitive shortcuts and heuristics for "mental fill-ins," such as:
+		* What kind of "mental fill-in" is 🍏🤤 "slaking thirst by thinking of plums"?
+			* —— Triggering physiological responses through imagination and memory to compensate for a lack of current resources.
+		* What kind of "mental fill-in" is 🧨🔥 "a single spark starting a prairie fire"?
+			* —— Inferring an imminent massive disruption from minute signs.
+		* What kind of "mental fill-in" is 🌬️👤 "catching at shadows and chasing the wind"?
+			* —— Constructing elaborate plots and causal relationships out of thin air when information is scarce.
+* Address the **[Symbol Grounding Problem](01-03-Symbol_Grounding_Problem.qmd)**:
+	* Plan the system's "**information needs and resource allocation**" based on response time scales, such as:
+		* Why and how should combustible resources be allocated to support the "water and fire" mechanism that sparked the 🚂💨 **Industrial Revolution**?	
+		* For 🌡️☁️ **hyperscale data centers**, "water and fire" refers to the balance between **power consumption** (fire) and **cooling systems** (water). How can a data center balance computing power (fire) with cooling (water) needs to plan its **extreme-scale deployment** of computing resources and energy consumption, ensuring stability and sustainability?
+		* For 🏭🤖 [Dark Factories](08----embodied_ai.qmd), "water and fire" denotes the synergy between **automated operations** (flowing continuously like water) and **energy supply** (fire) to achieve a **highly autonomous**, human-free closed-loop production system.
+		* Looking ahead to 🌐 **Embodied AI and Smart Cities**, "water and fire" will extend to the integration of the **energy grid** (fire) and **social infrastructure** (water representing circular resources). How should these resources be collaboratively allocated?
+* Address the **[AI Alignment & Control Problem](01-06-Alignment_Control_Problem.qmd)**:
+	* Design **ethical or behavioral constraints** to maintain controllability and predictability.
+		* 🥸🤖 Can an AI **State Grandmaster** truly audit a nation's **energy mix**, control $CO_{2}$ emissions, and alter the country's destiny?
+		* 🥳👨‍👩‍👧‍👦 Can an AI **Matchmaker** truly transform lives or even alter the birth rate of a nation or a community?
+
+When addressing these [AI Problematics](01----problematics.qmd), issues regarding **temporal and spatial scales**, as well as human **socio-technical** scaling, naturally surface.
+
+While human ❝mental fill-in❞ capacity is a useful "cognitive shortcut" that can be polished through experience and learning, the foundational issues of artificial intelligence—such as the **[Frame Problem](01-04-Frame_Problem.qmd)**, **[Gestalt Psychology](01-05-Gestalt_Psychology.qmd)**, and the **[Symbol Grounding Problem](01-03-Symbol_Grounding_Problem.qmd)**—constitute the empirical and engineering discipline focused on understanding and simulating these human "fill-in" experiences.
+
 ## ㉄ A Problem Set or a Discipline? 🤖
 
 Witnessing the ways humans perform ❝Mental Fill-in❞
@@ -68,37 +105,6 @@ These mental activities of ❝[Mental Fill-ins](appendix-glossary.qmd#def-mental
 It is this very mechanism that unlocks the key to understanding and innovating in Artificial Intelligence (AI):
 
 > The instinct for ❝[Mental Fill-ins](appendix-glossary.qmd#def-mental-fill-in)❞ is the human **"cognitive shortcut for actions."** Relying on experience and imagination, we fill in the blanks within incomplete information, sketch out a "fact," and drive ourselves to "take action."
-
-## 🖼️ Addressing AI Problematics ㉄
-
-By sketching "facts" and driving "actions," this structured view of cognitive capacities regarding "water" and "fire" can be utilized when building artificial intelligence systems to:
-
-* Address the **[Frame Problem](01-04-Frame_Problem.qmd)**:
-	* Define "**perception-decision-action**" patterns or modules, such as:
-		* What to do when it's too dark? 🔥
-		* What to do when too thirsty? 💧
-* Address **[Gestalt Psychology](01-05-Gestalt_Psychology.qmd)**:
-	  Provide cognitive shortcuts and heuristics for "mental fill-ins," such as:
-		* What kind of "mental fill-in" is 🍏🤤 "slaking thirst by thinking of plums"?
-			* —— Triggering physiological responses through imagination and memory to compensate for a lack of current resources.
-		* What kind of "mental fill-in" is 🧨🔥 "a single spark starting a prairie fire"?
-			* —— Inferring an imminent massive disruption from minute signs.
-		* What kind of "mental fill-in" is 🌬️👤 "catching at shadows and chasing the wind"?
-			* —— Constructing elaborate plots and causal relationships out of thin air when information is scarce.
-* Address the **[Symbol Grounding Problem](01-03-Symbol_Grounding_Problem.qmd)**:
-	* Plan the system's "**information needs and resource allocation**" based on response time scales, such as:
-		* Why and how should combustible resources be allocated to support the "water and fire" mechanism that sparked the 🚂💨 **Industrial Revolution**?	
-		* For 🌡️☁️ **hyperscale data centers**, "water and fire" refers to the balance between **power consumption** (fire) and **cooling systems** (water). How can a data center balance computing power (fire) with cooling (water) needs to plan its **extreme-scale deployment** of computing resources and energy consumption, ensuring stability and sustainability?
-		* For 🏭🤖 [Dark Factories](08----embodied_ai.qmd), "water and fire" denotes the synergy between **automated operations** (flowing continuously like water) and **energy supply** (fire) to achieve a **highly autonomous**, human-free closed-loop production system.
-		* Looking ahead to 🌐 **Embodied AI and Smart Cities**, "water and fire" will extend to the integration of the **energy grid** (fire) and **social infrastructure** (water representing circular resources). How should these resources be collaboratively allocated?
-* Address the **[AI Alignment & Control Problem](01-06-Alignment_Control_Problem.qmd)**:
-	* Design **ethical or behavioral constraints** to maintain controllability and predictability.
-		* 🥸🤖 Can an AI **State Grandmaster** truly audit a nation's **energy mix**, control $CO_{2}$ emissions, and alter the country's destiny?
-		* 🥳👨‍👩‍👧‍👦 Can an AI **Matchmaker** truly transform lives or even alter the birth rate of a nation or a community?
-
-When addressing these [AI Problematics](01----problematics.qmd), issues regarding **temporal and spatial scales**, as well as human **socio-technical** scaling, naturally surface.
-
-While human ❝mental fill-in❞ capacity is a useful "cognitive shortcut" that can be polished through experience and learning, the foundational issues of artificial intelligence—such as the **[Frame Problem](01-04-Frame_Problem.qmd)**, **[Gestalt Psychology](01-05-Gestalt_Psychology.qmd)**, and the **[Symbol Grounding Problem](01-03-Symbol_Grounding_Problem.qmd)**—constitute the empirical and engineering discipline focused on understanding and simulating these human "fill-in" experiences.
 
 ## 🦾⚡ Case in Point: ❝Mental Fill-ins❞ and VLA Robots {#sec-mental-fill-ins-case-VLA-Robots}
 
