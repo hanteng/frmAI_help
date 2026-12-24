@@ -33,6 +33,16 @@ book:
     - index.qmd
     - 00-02-notes-mental_fill-in.qmd
     - 00-03-notes-constructive_fill-in.qmd
+    - toc.qmd  # This page will display the full TOC/Listings
+    - part: "01----problematics.qmd"
+      chapters:
+        - 01-01-Turing_Test.qmd # id: sec-turing-test
+        - 01-02-Chinese_Room.qmd # id: sec-chinese-room
+        - 01-03-Symbol_Grounding_Problem.qmd # id: sec-symbol-grounding-problem
+        - 01-04-Frame_Problem.qmd # id: sec-frame-problem
+        - 01-05-Gestalt_Psychology.qmd # id: sec-gestalt-psychology
+        - 01-06-Alignment_Control_Problem.qmd # id: sec-alignment-control-problem
+        - 01-07-Language_Games.qmd # id: sec-language-games
   appendices:
     - appendix-action.qmd # id: app-brain
     - appendix-brain.qmd # id: app-brain
