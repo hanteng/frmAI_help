@@ -94,6 +94,32 @@ book:
         - 07-05-openai_five.qmd # id: sec-openai-five
         - 07-06-werewolf_ai.qmd # id: sec-werewolf-ai
         - 07-07-complex_strategic_simulation.qmd # id: sec-complex-strategic-simulation
+    - part: 08----embodied_ai.qmd
+      chapters:
+        - 08-01-robotics_and_physical_actuation.qmd # id: sec-robotics-and-physical-actuation
+        - 08-02-perception_and_environment.qmd # id: sec-perception-and-environment
+        - 08-03-adaptive_robotics.qmd # id: sec-adaptive-robotics
+        - 08-04-human_robot_interaction.qmd # id: sec-human-robot-interaction
+        - 08-05-robot_safety_and_robustness.qmd # id: sec-robot-safety-and-robustness
+        - 08-06-robot_tasks_and_goals.qmd # id: sec-robot-tasks-and-goals
+    - part: 09----ai_math.qmd
+      chapters:
+        - 09-01-collaborative_filtering.qmd # id: sec-collaborative-filtering
+        - 09-02-steepest_descent_method.qmd # id: sec-steepest-descent-method
+        - 09-03-bayesian_network.qmd # id: sec-bayesian-network
+        - 09-04-sparse_modeling.qmd # id: sec-sparse-modeling
+        - 09-05-markov_modeling.qmd # id: sec-markov-modeling
+        - 09-06-monte_carlo_tree_search.qmd # id: sec-monte-carlo-tree-search
+        - 09-07-hebb_rule.qmd # id: sec-hebb-rule
+        - 09-08-multi_agent_payoff_matrix.qmd # id: sec-multi-agent-payoff-matrix
+    - part: 10----ai_engineering.qmd
+      chapters:
+        - 10-01-API_MCP.qmd # id: sec-api-mcp
+        - 10-02-agent_reliability_evaluation.qmd # id: sec-agent-reliability-evaluation
+        - 10-03-prompt_engineering.qmd # id: sec-prompt-engineering
+        - 10-04-retrieval_augmented_generation.qmd # id: sec-retrieval-augmented-generation
+        - 10-05-context_engineering.qmd # id: sec-context-engineering
+        - 10-06-AI_PM.qmd # id: sec-ai-pm
   appendices:
     - appendix-action.qmd # id: app-brain
     - appendix-brain.qmd # id: app-brain
