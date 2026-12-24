@@ -90,7 +90,7 @@
 	* A. 💪[Action](appendix-action.qmd)："Action Concerto" 〜 Focusing on **Verbs** 
 	* B. 🧠[Brain](appendix-brain.qmd)："Naming Intelligence" 〜 Focusing on **Nouns** 
 	* C. 🪜[Cognitive Capacity](appendix-cognitive_capacity.qmd)："Framing Scaffolding" 〜 Focusing on **Nouns ➕ Verbs** 
-	* D. ⚙[MCP/API Classification](appendix-differentiating_API-MCP.qmd)
+	* D. ⚙[MCP/API Classification](appendix-distinguishing.qmd)
 	* E. 🌌[Mindmap](appendix-evolving_mindmap.qmd)
 	* F. 📔[Cover, Back Cover, and Spine](appendix-framing_cover_back.qmd)
 	* G. 🔖[Glossary](appendix-glossary.qmd)

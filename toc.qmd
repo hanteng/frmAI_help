@@ -83,7 +83,7 @@
 	* A. 💪[行動](appendix-action.qmd)：「行動協奏」〜 聚焦 **動詞** 
 	* B. 🧠[心智](appendix-brain.qmd)：「道智修行」〜 聚焦 **名詞** 
 	* C. 🪜[能力](appendix-cognitive_capacity.qmd)：「建補鷹架」〜 聚焦 **名詞➕動詞** 
-	* D. ⚙[API分類](appendix-differentiating_API-MCP.qmd)
+	* D. ⚙ [辨用](appendix-distinguishing.qmd)
 	* E. 本書🌌[心智圖](appendix-evolving_mindmap.qmd)
 	* F. 📔 [封面封底書脊](appendix-framing_cover_back.qmd)
 	* G. 🔖[詞彙表](appendix-glossary.qmd)
