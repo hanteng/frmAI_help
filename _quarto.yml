@@ -43,6 +43,33 @@ book:
         - 01-05-Gestalt_Psychology.qmd # id: sec-gestalt-psychology
         - 01-06-Alignment_Control_Problem.qmd # id: sec-alignment-control-problem
         - 01-07-Language_Games.qmd # id: sec-language-games
+    - part: 02----schools_paradigms.qmd
+      chapters:
+        - 02-01-symbolic_ai.qmd # id: sec-symbolic-ai
+        - 02-02-statistical_ai.qmd # id: sec-statistical-ai
+        - 02-03-neurosymbolic_ai.qmd # id: sec-neurosymbolic-ai
+        - 02-04-agi.qmd # id: sec-agi
+        - 02-05-connectionism.qmd # id: sec-connectionism
+        - 02-06-behaviorism.qmd # id: sec-behaviorism
+        - 02-07-large_language_models.qmd # id: sec-large-language-models
+    - part: 03----symbolic_ai.qmd
+      chapters:
+        - 03-01-formal_logic.qmd # id: sec-formal-logic
+        - 03-02-automatic_dialogue_systems.qmd # id: sec-automatic-dialogue-systems
+        - 03-03-expert_systems.qmd # id: sec-expert-systems
+        - 03-04-knowledge_representation.qmd # id: sec-knowledge-representation
+        - 03-05-knowledge_graph.qmd # id: sec-knowledge-graph
+        - 03-06-semantic_web.qmd # id: sec-semantic-web
+        - 03-07-ontology.qmd # id: sec-ontology
+    - part: 04----statistical_ai.qmd
+      chapters:
+        - 04-01-probabilistic_association.qmd # id: sec-probabilistic-association
+        - 04-02-llm_chatbots.qmd # id: sec-llm-chatbots
+        - 04-03-neural_networks.qmd # id: sec-neural-networks
+        - 04-04-feature_engineering.qmd # id: sec-feature-engineering
+        - 04-05-machine_learning_models.qmd # id: sec-machine-learning-models
+        - 04-06-llm_webassembly.qmd # id: sec-llm-webassembly
+        - 04-07-vector_space.qmd # id: sec-vector-space
   appendices:
     - appendix-action.qmd # id: app-brain
     - appendix-brain.qmd # id: app-brain
