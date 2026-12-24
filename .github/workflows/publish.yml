@@ -41,33 +41,13 @@ jobs:
         with:
           r-version: '4.6.2'
           use-public-rspm: true
-          
+
       # 4. Install R dependencies (Directly targeting your patched fork)
       - name: Install R Dependencies
         uses: r-lib/actions/setup-r-dependencies@v2
         with:
           packages: |
-            github::${{ env.BABELQUARTO_REPO }}
-
-      # NOTE: pak needs a real GitHub token to reliably resolve @main against
-      # the live commit and avoid anonymous rate limits / stale-cache installs
-      # on hosted runners. GITHUB_TOKEN is provided by Actions automatically;
-      # we just need to expose it as GITHUB_PAT for pak to pick up.
-      - name: Install and Verify Patched babelquarto Fork
-        env:
-          GITHUB_PAT: ${{ secrets.GITHUB_TOKEN }}
-        run: |
-          Rscript -e '
-            pak::pkg_install("hanteng/babelquarto@main", ask = FALSE)
-
-            info <- utils::packageDescription("babelquarto")
-            cat("=========================================\n")
-            cat("INSTALLED SOURCE:", info$RemoteUsername, "/", info$RemoteRepo, "\n")
-            cat("INSTALLED REF:   ", info$RemoteRef, "\n")
-            cat("INSTALLED SHA:   ", info$RemoteSha, "\n")
-            cat("=========================================\n")
-          '
-        shell: bash
+            github::hanteng/babelquarto@main
 
       # 5. Verify Versions
       - name: Verify Versions
