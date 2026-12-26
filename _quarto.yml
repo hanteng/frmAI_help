@@ -432,6 +432,9 @@ language:
 
 format-en:
   html:
+    include-in-header:
+      text: |
+        <meta name="google-site-verification" content="eb1d6d79c260ce0e" />
     lang: en
     theme:
       - zephyr                         # 或是你原本使用的基礎主題（如 default, slate 等）
