@@ -2,6 +2,8 @@ project:
   type: book
   resources:
     - CNAME               # Added to ensure your domain file is kept during rendering
+    - googleeb1d6d79c260ce0e.html
+
   output-dir: _book
 
 title-en: "Harnessing Intelligence with Frames"
@@ -446,7 +448,7 @@ format:
     include-in-header:
       text: |
         <meta name="google-site-verification" content="Id6tmbs7HdaIrMrH_Wh7LAWDBrtiPkseFvhLhA0onuM" />
-    include-after-body: analytics.html
+    include-after-body: _includes/analytics.html
     lang: zh-hant
     css: styles.css
     theme:
